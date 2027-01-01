@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Lorenzo Toti — Security Researcher</title>
+  <desc id="description">Social preview for Lorenzo Toti, also known as sp1nn4k3r, Security Researcher.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101619"/>
+      <stop offset="1" stop-color="#172023"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#d7eee0" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="64" y="64" width="1072" height="502" rx="16" fill="none" stroke="#465653"/>
+  <path d="M64 150H1136" stroke="#465653"/>
+  <circle cx="100" cy="108" r="8" fill="#b5ed83"/>
+  <text x="126" y="116" fill="#b7c1c0" font-family="monospace" font-size="20" letter-spacing="2">SECURITY RESEARCH · RESPONSIBLE DISCLOSURE</text>
+  <text x="100" y="310" fill="#f0f3ed" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="700" letter-spacing="-5">Lorenzo Toti</text>
+  <text x="104" y="382" fill="#b5ed83" font-family="monospace" font-size="34">sp1nn4k3r</text>
+  <text x="104" y="468" fill="#b7c1c0" font-family="Arial, Helvetica, sans-serif" font-size="29">Security Researcher</text>
+  <path d="M100 512H300" stroke="#b5ed83" stroke-width="4"/>
+  <text x="1092" y="528" fill="#b7c1c0" font-family="monospace" font-size="18" text-anchor="end">SP1NN4K3R.GITHUB.IO</text>
+</svg>

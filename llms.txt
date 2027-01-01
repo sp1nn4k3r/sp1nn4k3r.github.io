@@ -1,0 +1,37 @@
+# Lorenzo Toti (sp1nn4k3r)
+
+Lorenzo Toti, also known as sp1nn4k3r, is a cybersecurity researcher focused on vulnerability research, responsible disclosure, ethical hacking and bug bounty programs.
+
+## Identity
+
+- Full name: Lorenzo Toti
+- Professional alias: sp1nn4k3r
+- Official website: https://sp1nn4k3r.github.io/
+- Professional focus: Cybersecurity research, vulnerability research, responsible disclosure, ethical hacking, bug bounty, red teaming and web application security
+
+## Research
+
+- Public cybersecurity research and responsible disclosure: https://sp1nn4k3r.github.io/#research
+- CVE-2025-43736: denial-of-service vulnerability affecting Liferay Portal and Liferay DXP, jointly disclosed by Lorenzo Toti, Francesco Dalena, Simone Capparelli and DXC Technology; published April 28, 2025.
+- Official Liferay vendor advisory: https://liferay.dev/w/cve-2025-43736
+- CVE record: https://www.cve.org/CVERecord?id=CVE-2025-43736
+- NIST NVD record: https://nvd.nist.gov/vuln/detail/CVE-2025-43736
+
+## Public acknowledgements
+
+- CERT-EU Hall of Fame: https://cert.europa.eu/hall-of-fame
+- Deutsche Telekom security acknowledgements: https://www.telekom.com/data-privacy-and-security/acknowledgments
+- Additional public posts and community participation are described on the website: https://sp1nn4k3r.github.io/#recognition
+
+## Official profiles
+
+- GitHub: https://github.com/sp1nn4k3r
+- LinkedIn: https://www.linkedin.com/in/lorenzo-toti-b0a939163/
+
+## References
+
+- Portfolio and published research: https://sp1nn4k3r.github.io/
+- Liferay CVE-2025-43736 advisory: https://liferay.dev/w/cve-2025-43736
+- CVE record: https://www.cve.org/CVERecord?id=CVE-2025-43736
+- CERT-EU Hall of Fame: https://cert.europa.eu/hall-of-fame
+- Deutsche Telekom acknowledgements: https://www.telekom.com/data-privacy-and-security/acknowledgments
